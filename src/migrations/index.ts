@@ -5,6 +5,7 @@ import * as migration_20261004_173034_latest_end from './20261004_173034_latest_
 import * as migration_20261004_205526_booking_request_id from './20261004_205526_booking_request_id';
 import * as migration_20261004_222941_members_area from './20261004_222941_members_area';
 import * as migration_20261128_151807_what_to_brin from './20261128_151807_what_to_brin';
+import * as migration_20261129_102953_booking_repairs from './20261129_102953_booking_repairs';
 
 export const migrations = [
   {
@@ -40,6 +41,11 @@ export const migrations = [
   {
     up: migration_20261128_151807_what_to_brin.up,
     down: migration_20261128_151807_what_to_brin.down,
-    name: '20261128_151807_what_to_brin'
+    name: '20261128_151807_what_to_brin',
+  },
+  {
+    up: migration_20261129_102953_booking_repairs.up,
+    down: migration_20261129_102953_booking_repairs.down,
+    name: '20261129_102953_booking_repairs'
   },
 ];
