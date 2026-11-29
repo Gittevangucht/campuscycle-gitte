@@ -220,6 +220,7 @@ export function BookingForm(props: BookingFormProps) {
         </div>
 
         <RepairChoice repairs={props.repairs} />
+        {/* W6: <RepairChoice repairs={props.repairs} /> */}
         {/* The trap field: name="extra" is TRAP_FIELD in src/tasks/book-slot/guards.ts (keep the two the
             same). People never see it, a screen reader skips it (aria-hidden) and Tab never reaches it
             (tabIndex -1); a program that fills in every field fills this one, and its booking is not
